@@ -68,6 +68,10 @@ The Python backend (`server.py`) requires a separate Python-compatible hosting s
 
 GitHub: https://github.com/ParneetBuilds
 
+# 🎬 CINEVERSE
+
+🌐 **Live Website:** https://parneetbuilds.github.io/CINEVERSE/
+
 ---
 
 *Made with passion for cinema and technology. 🎬*
